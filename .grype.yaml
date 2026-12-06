@@ -1,53 +1,158 @@
 # Temporary exceptions for the release scan, tracked in
-# https://github.com/wodby/node/issues/23. Remove them by 2026-11-15.
+# https://github.com/wodby/node/issues/29. Remove them by 2026-12-31.
 #
-# npm bundles vulnerable copies of these packages, and the latest npm releases
-# still ship the same versions, so updating npm does not fix them. Each rule
-# covers only npm's own copy; the same package anywhere else still fails.
+# npm bundles a vulnerable copy of tar, and the latest npm release (12.2.3)
+# still ships it, so updating npm does not fix it. Each rule covers only npm's
+# own copy; the same package anywhere else still fails.
 
 # Keep accepted findings visible in scan reports.
 show-suppressed: true
 
 ignore:
-  - vulnerability: CVE-2026-109869
-    reason: undici bundled in npm; no npm release has the fix yet (wodby/node#23)
+  - vulnerability: CVE-2026-140229
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
-      name: undici
-      version: 6.29.0
+      name: tar
+      version: 7.5.22
       type: npm
       location: /usr/local/lib/node_modules/npm/**
-  - vulnerability: CVE-2026-87018
-    reason: undici bundled in npm; no npm release has the fix yet (wodby/node#23)
+  - vulnerability: CVE-2026-140230
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
-      name: undici
-      version: 6.29.0
+      name: tar
+      version: 7.5.22
       type: npm
       location: /usr/local/lib/node_modules/npm/**
-  - vulnerability: CVE-2026-109383
-    reason: undici bundled in npm; no npm release has the fix yet (wodby/node#23)
+  - vulnerability: CVE-2026-140231
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
-      name: undici
-      version: 6.29.0
+      name: tar
+      version: 7.5.22
       type: npm
       location: /usr/local/lib/node_modules/npm/**
-  - vulnerability: CVE-2026-109924
-    reason: undici bundled in npm; no npm release has the fix yet (wodby/node#23)
+  - vulnerability: CVE-2026-140234
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
-      name: undici
-      version: 6.29.0
+      name: tar
+      version: 7.5.22
       type: npm
       location: /usr/local/lib/node_modules/npm/**
-  - vulnerability: CVE-2026-109932
-    reason: undici bundled in npm; no npm release has the fix yet (wodby/node#23)
+  - vulnerability: CVE-2026-140235
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
-      name: undici
-      version: 6.29.0
+      name: tar
+      version: 7.5.22
       type: npm
       location: /usr/local/lib/node_modules/npm/**
-  - vulnerability: CVE-2026-111997
-    reason: ip-address bundled in npm; no npm release has the fix yet (wodby/node#23)
+  - vulnerability: CVE-2026-140236
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
-      name: ip-address
-      version: 10.7.2
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140237
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140238
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140239
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140240
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140241
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140242
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140244
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140245
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140246
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140247
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140248
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140249
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140250
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140251
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140252
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
       type: npm
       location: /usr/local/lib/node_modules/npm/**
