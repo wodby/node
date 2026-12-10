@@ -9,6 +9,20 @@
 show-suppressed: true
 
 ignore:
+  - vulnerability: CVE-2026-140118
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
+  - vulnerability: CVE-2026-140119
+    reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
+    package:
+      name: tar
+      version: 7.5.22
+      type: npm
+      location: /usr/local/lib/node_modules/npm/**
   - vulnerability: CVE-2026-140229
     reason: tar bundled in npm; no npm release has the fix yet (wodby/node#29)
     package:
